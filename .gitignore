@@ -1,0 +1,13 @@
+.env
+.venv/
+Scripts/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+Include/
+Lib/
+pyvenv.cfg
+CLAUDE.md
+PROMPT_INICIAL.md
+PROMPT_RODADA_2*.md
